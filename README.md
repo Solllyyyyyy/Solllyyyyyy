@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I’m Soliat
 
-<!--
-**Solllyyyyyy/Solllyyyyyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Analyst | Business Intelligence Enthusiast | Problem Solver
 
-Here are some ideas to get you started:
+I’m a data analyst passionate about transforming raw data into meaningful insights that support smarter decision-making. I enjoy working with data visualization, analytics, and storytelling to uncover trends, solve problems, and drive impact.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Skills & Tools
+
+* **Programming & Query Languages:** SQL, Python
+* **Data Visualization:** Power BI, Tableau, Excel
+* **Data Analysis:** Data Cleaning, Data Transformation, Exploratory Data Analysis (EDA)
+* **Database Management:** MySQL, PostgreSQL
+* **Other Tools:** Git, GitHub, Google Sheets
+* 
+---
+
+## What I’m Currently Learning
+
+* Advanced SQL optimization
+* Machine Learning fundamentals
+* Data storytelling and dashboard design
+
+---
+
+## Let’s Connect
+
+* LinkedIn: www.linkedin.com/in/soliat-adebowale-2ab97b228
+* Email: adebowalesoliat@gmail.com
+
+Thanks for visiting my portfolio!
